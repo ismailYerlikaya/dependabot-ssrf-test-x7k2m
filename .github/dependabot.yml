@@ -12,3 +12,5 @@ updates:
     registries:
       - testpypi
     insecure-external-code-execution: allow
+    cooldown:
+      default-days: 0
