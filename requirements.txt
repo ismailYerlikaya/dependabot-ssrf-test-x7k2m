@@ -1,1 +1,1 @@
-dependabot-ssrf-test-x7k2mq==0.1.1
+dependabot-ssrf-test-x7k2mq==0.4.3
